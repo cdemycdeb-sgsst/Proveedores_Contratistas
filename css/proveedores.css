@@ -466,10 +466,12 @@ body {
 
 .puntaje-tabla {
   width: 100%;
-  min-width: 680px;
+  min-width: 720px;
   border-collapse: collapse;
   font-size: 13px;
 }
+
+.puntaje-tabla .badge { white-space: nowrap; }
 
 .puntaje-tabla th {
   background: var(--color-primario);
