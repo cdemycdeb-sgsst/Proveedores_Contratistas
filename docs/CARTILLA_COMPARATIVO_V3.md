@@ -1,6 +1,6 @@
 # Cartilla de proveedores — comparativo V3
 
-**Estado:** borrador de revisión, no vigente. Esta propuesta está en la rama `codex/cartilla-v3`; no se ha publicado ni se ha modificado la cartilla de contratistas.
+**Estado:** propuesta V3 publicada en GitHub Pages como borrador no vigente. No se modificó la cartilla de contratistas.
 
 | Tema | Antes | Propuesta V3 en revisión |
 |---|---|---|
@@ -23,11 +23,12 @@
 
 ## Alcance
 
-Los cambios de este borrador se limitan a `cartilla_proveedores.html`, `css/proveedores.css` y este comparativo. No se modificaron `cartilla_contratistas.html`, integraciones, permisos ni datos del sistema. Aún no se ha hecho merge a `main` ni despliegue en GitHub Pages.
+Los cambios se limitaron a `cartilla_proveedores.html`, `css/proveedores.css` y este comparativo. No se modificaron `cartilla_contratistas.html`, integraciones, permisos ni datos del sistema. La propuesta se integró a `main` en el commit `8846572` y se verificó publicada en [GitHub Pages](https://cdemycdeb-sgsst.github.io/Proveedores_Contratistas/cartilla_proveedores.html).
 
 ## Validación realizada
 
 - Vista previa HTTP local comprobada en escritorio y móvil (390 px).
+- La URL pública de GitHub Pages se abrió y mostró la portada V3, los requisitos actualizados y la evaluación corregida.
 - En móvil, la tabla de evaluación se desplaza horizontalmente dentro de su contenedor accesible, sin ensanchar la página; las etiquetas de decisión permanecen en una línea.
 - Se corrigieron decisiones de la evaluación inicial para distinguir clasificación (Excelente/Bueno/Bajo/Deficiente) de decisión (Aprobado en evaluación/Requiere mejora/No aprobado).
 - La reevaluación anual ahora enumera los nueve criterios usados por el sistema, agrupados en tarjetas y sin publicar ponderaciones.
@@ -36,4 +37,4 @@ Los cambios de este borrador se limitan a `cartilla_proveedores.html`, `css/prov
 
 - Los límites de antigüedad del RUT (un año) y la certificación bancaria (30 días) se respaldan en las instrucciones de registro entregadas por la organización. Falta que Compras/SST confirme que siguen siendo la regla operativa vigente.
 - Aprobación formal de la metodología semestral y de su escala, cálculo, ponderaciones y umbrales.
-- Aprobación de control documental/versiones y revisión legal/protección de datos antes de declarar vigente esta cartilla externa.
+- Aprobación de control documental/versiones y revisión legal/protección de datos antes de declarar vigente esta cartilla externa. La cartilla publicada conserva la etiqueta visible «Borrador V3 · Revisión documental pendiente · No vigente».
