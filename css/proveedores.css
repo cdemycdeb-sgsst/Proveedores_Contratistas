@@ -450,11 +450,28 @@ body {
 .check-icon svg { width: 12px; height: 12px; }
 
 /* ── TABLA PUNTAJE ── */
+.tabla-desplazable {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--gris-borde);
+  border-radius: 8px;
+}
+
+.tabla-desplazable:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 2px;
+}
+
 .puntaje-tabla {
   width: 100%;
+  min-width: 720px;
   border-collapse: collapse;
   font-size: 13px;
 }
+
+.puntaje-tabla .badge { white-space: nowrap; }
 
 .puntaje-tabla th {
   background: var(--color-primario);
