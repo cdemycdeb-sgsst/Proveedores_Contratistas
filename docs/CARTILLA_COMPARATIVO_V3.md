@@ -23,8 +23,17 @@
 
 ## Alcance
 
-Los cambios de este borrador se limitan a `cartilla_proveedores.html`. No se modificaron `cartilla_contratistas.html`, integraciones, permisos ni datos del sistema. No se ha hecho merge a `main` ni despliegue en GitHub Pages.
+Los cambios de este borrador se limitan a `cartilla_proveedores.html`, `css/proveedores.css` y este comparativo. No se modificaron `cartilla_contratistas.html`, integraciones, permisos ni datos del sistema. Aún no se ha hecho merge a `main` ni despliegue en GitHub Pages.
 
-## Validación pendiente
+## Validación realizada
 
-Se cotejó el contenido con el procedimiento disponible y se revisó la diferencia de código; la vista visual en navegador no se pudo abrir desde el archivo local. Antes de fusionar, revisar la presentación en una vista previa HTTP, especialmente el comportamiento móvil y las tablas.
+- Vista previa HTTP local comprobada en escritorio y móvil (390 px).
+- En móvil, la tabla de evaluación se desplaza horizontalmente dentro de su contenedor accesible, sin ensanchar la página; las etiquetas de decisión permanecen en una línea.
+- Se corrigieron decisiones de la evaluación inicial para distinguir clasificación (Excelente/Bueno/Bajo/Deficiente) de decisión (Aprobado en evaluación/Requiere mejora/No aprobado).
+- La reevaluación anual ahora enumera los nueve criterios usados por el sistema, agrupados en tarjetas y sin publicar ponderaciones.
+
+## Dependencias documentales pendientes
+
+- Los límites de antigüedad del RUT (un año) y la certificación bancaria (30 días) se respaldan en las instrucciones de registro entregadas por la organización. Falta que Compras/SST confirme que siguen siendo la regla operativa vigente.
+- Aprobación formal de la metodología semestral y de su escala, cálculo, ponderaciones y umbrales.
+- Aprobación de control documental/versiones y revisión legal/protección de datos antes de declarar vigente esta cartilla externa.
